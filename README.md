@@ -1,14 +1,26 @@
 # Roufiya Photography Portfolio
 
-A visual portfolio for Roufiya V., featuring travel, nature and everyday photography.
+A visual photography portfolio by Roufiya V., featuring travel, nature and everyday photography.
 
-## Nature collection
-A dedicated nature photography page is available at [nature.html](./nature.html).
+## View the portfolio
 
-### Add the photographs
-Download the companion project ZIP and upload its `assets/` folder into the root of this repository. The nine image files must be at `assets/<filename>` so that `nature.html` can display them.
+- **Live website:** https://roufiya.github.io/Roufiya-Photography-Portfolio/
+- **GitHub repository:** https://github.com/ROUFIYA/Roufiya-Photography-Portfolio
 
-## Enable GitHub Pages
-In **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. The main portfolio will be available at the repository's GitHub Pages URL, and the nature collection at `/nature.html`.
+## Photography collections
 
-Photographs supplied by Roufiya. Captions and page copy can be edited in `nature.html`.
+Browse the photographs and visual collections showcased in this portfolio. The dedicated nature photography page is available at [Nature Collection](./nature.html).
+
+## About this portfolio
+
+This portfolio presents selected photography work, with a focus on travel, nature and everyday visual moments. It can be shared as a sample of my creative work and visual storytelling.
+
+## Website
+
+The portfolio is built as a simple web project using HTML, CSS and image assets. The source files and photographs are maintained in this repository.
+
+## GitHub Pages
+
+The site is configured for GitHub Pages. To publish updates, use **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/(root)`, then save.
+
+Photographs supplied by Roufiya V.
